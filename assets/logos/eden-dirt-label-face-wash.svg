@@ -1,18 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 520" width="380" height="520" role="img" aria-label="Face Wash future SKU label template">
-  <title>Eden &amp; Dirt — Face Wash Label Template</title>
+  <title>Eden &amp; Dirt — Face Wash Label Template (Dark Moss Edition)</title>
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&amp;family=IBM+Plex+Mono:wght@400&amp;family=Inter:wght@400;500&amp;display=swap');
-    .paper { fill: #EAE4D9; stroke: #99978F; stroke-width: 1; stroke-dasharray: 5 4; }
-    .rule { stroke: #99978F; stroke-width: 0.9; }
-    .rule-soft { stroke: #C7BBA9; stroke-width: 0.65; }
-    .brand { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 16px; letter-spacing: 0.22em; fill: #292A28; font-weight: 500; }
-    .amp { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-weight: 300; fill: #685344; }
-    .mono-sm { font-family: 'IBM Plex Mono', monospace; font-size: 9.5px; letter-spacing: 0.14em; fill: #685344; }
-    .mono-dark { font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.16em; fill: #292A28; }
-    .title { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 31px; letter-spacing: 0.14em; fill: #685344; font-weight: 400; }
-    .cat { font-family: 'Inter', sans-serif; font-size: 10.5px; letter-spacing: 0.24em; fill: #685344; font-weight: 500; }
-    .quote { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-size: 15.5px; fill: #685344; }
-    .body { font-family: 'Inter', sans-serif; font-size: 10px; fill: #685344; letter-spacing: 0.02em; }
+    .paper { fill: #232521; stroke: #566840; stroke-width: 1; stroke-dasharray: 5 4; }
+    .rule { stroke: #566840; stroke-width: 0.9; }
+    .rule-soft { stroke: #3A3E36; stroke-width: 0.65; }
+    .brand { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 16px; letter-spacing: 0.22em; fill: #DDD5C7; font-weight: 500; }
+    .amp { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-weight: 300; fill: #B7C0A8; }
+    .mono-sm { font-family: 'IBM Plex Mono', monospace; font-size: 9.5px; letter-spacing: 0.14em; fill: #B7C0A8; }
+    .mono-dark { font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.16em; fill: #DDD5C7; }
+    .title { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 31px; letter-spacing: 0.14em; fill: #AFA493; font-weight: 400; }
+    .cat { font-family: 'Inter', sans-serif; font-size: 10.5px; letter-spacing: 0.24em; fill: #AFA493; font-weight: 500; }
+    .quote { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-size: 15.5px; fill: #B7C0A8; }
+    .body { font-family: 'Inter', sans-serif; font-size: 10px; fill: #AFA493; letter-spacing: 0.02em; }
   </style>
   <rect x="10" y="10" width="360" height="500" class="paper" />
   <text x="36" y="54" class="brand">EDEN <tspan class="amp">&amp;</tspan> DIRT</text>
@@ -32,7 +32,7 @@
 
   <line x1="36" y1="368" x2="344" y2="368" class="rule-soft" />
   <text x="36" y="394" class="mono-sm">SYSTEM NOTE</text>
-  <text x="36" y="414" class="body">Same grid, rule weights &amp; matte ivory stock.</text>
+  <text x="36" y="414" class="body">Same grid, rule weights &amp; matte dark stock.</text>
   <text x="36" y="432" class="body">Designed for facial skincare expansion.</text>
 
   <line x1="36" y1="458" x2="344" y2="458" class="rule" />

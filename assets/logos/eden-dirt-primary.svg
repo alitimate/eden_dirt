@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 140" width="820" height="140" role="img" aria-label="Eden &amp; Dirt primary wordmark">
-  <title>Eden &amp; Dirt — Primary Wordmark</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 140" width="820" height="140" role="img" aria-label="Eden &amp; Dirt dark-ink wordmark for light labels">
+  <title>Eden &amp; Dirt — Wordmark (Dark Ink / Moss)</title>
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,300&amp;display=swap');
     .word {
@@ -7,14 +7,14 @@
       font-size: 62px;
       font-weight: 400;
       letter-spacing: 0.24em;
-      fill: #292A28;
+      fill: #191A18;
     }
     .amp {
       font-family: 'Cormorant Garamond', 'Baskerville', 'Georgia', serif;
       font-size: 56px;
       font-style: italic;
       font-weight: 300;
-      fill: #685344;
+      fill: #35491D;
     }
   </style>
   <text x="366" y="92" text-anchor="end" class="word">EDEN</text>

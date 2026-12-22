@@ -1,28 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="Eden &amp; Dirt E&amp;D monogram seal">
-  <title>Eden &amp; Dirt — Monogram Seal</title>
+  <title>Eden &amp; Dirt — Monogram Seal (Dark Surface)</title>
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;1,300&amp;display=swap');
     .letter {
       font-family: 'Cormorant Garamond', 'Baskerville', 'Didot', 'Georgia', serif;
       font-size: 58px;
       font-weight: 400;
-      fill: #292A28;
+      fill: #DDD5C7;
     }
     .amp {
       font-family: 'Cormorant Garamond', 'Baskerville', 'Georgia', serif;
       font-size: 38px;
       font-style: italic;
       font-weight: 300;
-      fill: #685344;
+      fill: #B7C0A8;
     }
     .frame {
       fill: none;
-      stroke: #292A28;
+      stroke: #DDD5C7;
       stroke-width: 1;
     }
     .inner {
       fill: none;
-      stroke: #99978F;
+      stroke: #566840;
       stroke-width: 0.75;
     }
   </style>
