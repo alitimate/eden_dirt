@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 520" width="380" height="520" role="img" aria-label="Forever Yours Liquid Hand Soap front label mockup">
+  <title>Eden &amp; Dirt — Forever Yours Label Mockup</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&amp;family=IBM+Plex+Mono:wght@400&amp;family=Inter:wght@400;500&amp;display=swap');
+    .paper { fill: #EAE4D9; stroke: #C7BBA9; stroke-width: 1; }
+    .rule { stroke: #292A28; stroke-width: 0.9; }
+    .rule-soft { stroke: #99978F; stroke-width: 0.65; }
+    .brand { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 16px; letter-spacing: 0.22em; fill: #292A28; font-weight: 500; }
+    .amp { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-weight: 300; fill: #685344; }
+    .mono-sm { font-family: 'IBM Plex Mono', monospace; font-size: 9.5px; letter-spacing: 0.14em; fill: #62634B; }
+    .mono-dark { font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.16em; fill: #292A28; }
+    .title { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 31px; letter-spacing: 0.14em; fill: #292A28; font-weight: 400; }
+    .cat { font-family: 'Inter', sans-serif; font-size: 10.5px; letter-spacing: 0.24em; fill: #292A28; font-weight: 500; }
+    .quote { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-size: 15.5px; fill: #685344; }
+    .body { font-family: 'Inter', sans-serif; font-size: 10px; fill: #292A28; letter-spacing: 0.02em; }
+  </style>
+  <rect x="10" y="10" width="360" height="500" class="paper" />
+  <!-- Header row -->
+  <text x="36" y="54" class="brand">EDEN <tspan class="amp">&amp;</tspan> DIRT</text>
+  <text x="344" y="52" text-anchor="end" class="mono-sm">NO. 02 · HANDS</text>
+  <line x1="36" y1="68" x2="344" y2="68" class="rule" />
+
+  <!-- Product Title -->
+  <text x="36" y="148" class="title">FOREVER YOURS</text>
+  <text x="36" y="176" class="cat">PERFUMED LIQUID HAND SOAP</text>
+
+  <line x1="36" y1="202" x2="344" y2="202" class="rule-soft" />
+
+  <!-- Fragrance Notes -->
+  <text x="36" y="230" class="mono-sm">FRAGRANCE NOTES</text>
+  <text x="36" y="252" class="mono-dark">GINGER · LEMONGRASS · VETIVER</text>
+
+  <!-- Subtle Story Fragment -->
+  <text x="36" y="302" class="quote">“A touch you remember.</text>
+  <text x="36" y="322" class="quote">A fragrance you never forget.”</text>
+
+  <!-- Details -->
+  <line x1="36" y1="368" x2="344" y2="368" class="rule-soft" />
+  <text x="36" y="394" class="mono-sm">PROFILE</text>
+  <text x="36" y="414" class="body">Fresh, invigorating, confident &amp; grounded.</text>
+  <text x="36" y="432" class="body">Cleanses dirt &amp; food odours; aloe vera care.</text>
+
+  <!-- Footer Batch & Volume -->
+  <line x1="36" y1="458" x2="344" y2="458" class="rule" />
+  <text x="36" y="482" class="mono-sm">BATCH: ________</text>
+  <text x="344" y="482" text-anchor="end" class="mono-dark">VOL. [TBD] ML</text>
+</svg>

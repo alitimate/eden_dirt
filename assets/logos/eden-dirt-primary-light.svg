@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 140" width="820" height="140" role="img" aria-label="Eden &amp; Dirt inverted light wordmark">
+  <title>Eden &amp; Dirt — Primary Wordmark (Light)</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,300&amp;display=swap');
+    .word {
+      font-family: 'Cormorant Garamond', 'Baskerville', 'Didot', 'Georgia', serif;
+      font-size: 62px;
+      font-weight: 400;
+      letter-spacing: 0.24em;
+      fill: #EAE4D9;
+    }
+    .amp {
+      font-family: 'Cormorant Garamond', 'Baskerville', 'Georgia', serif;
+      font-size: 56px;
+      font-style: italic;
+      font-weight: 300;
+      fill: #C7BBA9;
+    }
+  </style>
+  <text x="366" y="92" text-anchor="end" class="word">EDEN</text>
+  <text x="410" y="90" text-anchor="middle" class="amp">&amp;</text>
+  <text x="462" y="92" text-anchor="start" class="word">DIRT</text>
+</svg>
